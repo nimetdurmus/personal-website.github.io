@@ -309,7 +309,7 @@ html {
 .section-heading .line-dec {
     width: 60px;
     height: 3px;
-    background-color: rgba(13, 12, 34, 0.92);
+    background-color: rgba(67, 21, 125, 0.92);
     margin: 10px auto;
 }
 
@@ -336,7 +336,7 @@ html {
 }
 
 .white-button a:hover {
-    background-color: rgba(13, 12, 34, 0.92);
+    background-color: rgba(67, 21, 125, 0.92);
     color: #fff;
 }
 
@@ -357,7 +357,7 @@ button {
 
 button:hover {
     outline: none;
-    background-color: rgba(13, 12, 34, 0.92);
+    background-color: rgba(67, 21, 125, 0.92);
     color: #fff;
 }
 
@@ -581,7 +581,7 @@ figure.snip1321 span {
 figure.snip1321 i {
   position: relative!important;
   font-size: 18px;
-  background-color: rgba(13, 12, 34, 0.92);
+  background-color: rgba(67, 21, 125, 0.92);
   width: 40px;
   height: 40px;
   display: inline-block;
